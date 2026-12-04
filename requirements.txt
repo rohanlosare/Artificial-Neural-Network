@@ -1,5 +1,6 @@
 flask
 gunicorn
 keras
+tensorflow-cpu
 numpy
 h5py
