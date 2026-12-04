@@ -2,4 +2,4 @@ flask
 gunicorn
 keras
 numpy
-tensorflow
+h5py
